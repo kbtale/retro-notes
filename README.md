@@ -155,3 +155,5 @@ The "Retro" feel is achieved through a custom design system:
 ## License
 
 Distributed under the MIT License.
+
+This is an archived project. No need to update this further.
